@@ -1,0 +1,6 @@
+# The track itself is too big for the repository; it goes into Releases
+*.kn5
+*.zip
+
+# Blender export log
+*_export_log.txt
